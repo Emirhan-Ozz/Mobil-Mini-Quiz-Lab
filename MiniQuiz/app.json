@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Python Quiz",
+    "slug": "MiniQuiz",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./gorseller/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#020817",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#06173A",
+        "foregroundImage": "./gorseller/android-icon-foreground.png",
+        "backgroundImage": "./gorseller/android-icon-background.png",
+        "monochromeImage": "./gorseller/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./gorseller/favicon.png"
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
